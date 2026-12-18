@@ -1,0 +1,15 @@
+# Copiá este archivo como ".Renviron" (mismo nombre, con punto, sin ".example") dentro de la carpeta app/
+# y completá los valores. NUNCA subas el .Renviron a Drive/GitHub ni lo mandes por chat.
+APP_ENV=piloto
+APP_URL=http://localhost:3838
+PGHOST=localhost
+PGPORT=5433
+PGDATABASE=biblioteca
+APP_PG_USER=shiny_app
+APP_PG_PASSWORD=
+FOTOS_DIR=fotos
+MOSTRAR_PIN_EN_PANTALLA=TRUE
+SMTP_USER=chosmalalb@gmail.com
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=465
+SMTP_PASSWORD=

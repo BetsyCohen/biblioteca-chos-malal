@@ -1,0 +1,16 @@
+form,pagina_id,titulo,orden,show_if
+alta,bienvenida,Bienvenida,1,
+alta,informacion_general,Información general,2,
+alta,habitos_lectura,Hábitos de lectura,3,
+alta,otros_habitos_culturales,Otros hábitos culturales,4,
+alta,condiciones_salud,Condiciones de salud,5,
+libro,identificacion,Identificación bibliográfica,1,
+libro,triage,Triage,2,
+libro,dimensiones,Registro de dimensiones y fotográfico,3,
+libro,limpieza,Limpieza / Cuarentena,4,
+libro,relevamiento,Relevamiento,5,"tipo_relevamiento == ""regular"""
+libro,ra_estado,Relevamiento ampliado · Estado general,6,"tipo_relevamiento == ""ampliado"""
+libro,ra_encuad,Relevamiento ampliado · Encuadernación,7,"tipo_relevamiento == ""ampliado"""
+libro,ra_hojas,"Relevamiento ampliado · Bloque de hojas, guardas, capitel y estado del papel",8,"tipo_relevamiento == ""ampliado"""
+libro,ra_interv,Relevamiento ampliado · Intervenciones anteriores,9,"tipo_relevamiento == ""ampliado"""
+libro,ra_patrim,Relevamiento ampliado · Información patrimonial,10,"tipo_relevamiento == ""ampliado"""

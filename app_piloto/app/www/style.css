@@ -1,0 +1,49 @@
+:root { --marca: #1F5F8B; --marca-oscuro: #174a6d; --fondo: #f5f7f9; --borde: #dfe5ea; }
+body { background: var(--fondo); }
+.topbar { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;
+          background:#fff; border-bottom:3px solid var(--marca); padding:8px 16px; position:sticky; top:0; z-index:50; }
+.brand { display:flex; align-items:center; gap:10px; font-weight:600; color:var(--marca-oscuro); }
+.logo { height:38px; }
+.topbar-right { display:flex; gap:6px; align-items:center; }
+.container-main { max-width: 860px; margin: 18px auto; padding: 0 12px 60px; }
+.card-box { background:#fff; border:1px solid var(--borde); border-radius:14px; padding:22px 24px; box-shadow:0 1px 3px rgba(0,0,0,.05); }
+.card-box.narrow { max-width: 460px; margin: 30px auto; }
+.center { text-align:center; }
+.muted { color:#6b7782; font-size:.9em; }
+.warn { color:#9a5b00; font-weight:600; }
+.item-error, .err { color:#b3261e; font-size:.9em; min-height:1.1em; margin:4px 0; }
+.has-error { border-left:4px solid #b3261e; padding-left:10px; }
+.item-row, .form-item { margin-bottom:18px; }
+.id-pin { background:#eef6fb; border-radius:10px; padding:10px; margin:12px auto; max-width:280px; font-size:1.3em; }
+.tejuelo-box { margin-top:18px; text-align:left; }
+.final-buttons { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:14px; }
+.datos-table { width:100%; } .datos-table td { padding:5px 8px; border-bottom:1px solid var(--borde); } .datos-table td.k { color:#6b7782; width:45%; }
+.page-nav, .nav-buttons { display:flex; justify-content:space-between; margin-top:22px; gap:10px; }
+@media (max-width:600px) { .card-box { padding:16px 14px; } .brand span { font-size:.85em; } }
+
+/* ---- ajustes tras la prueba del 23/11 ---- */
+.shiny-input-container, .form-group, .pretty-group { width: 100% !important; max-width: none !important; }
+.group-label, .control-label { display:block; font-weight:600; font-size:1rem; margin-bottom:6px; }
+.matriz-fila { margin: 2px 0; }
+.form-item .shiny-input-container > label { font-weight:600; }
+.datepicker { font-size: 1rem; }
+
+/* ---- ajustes tras la revisión del 8/12 ---- */
+.form-destacado { font-size: 1.15rem; font-weight: 700; margin: 10px 0; }
+.aviso-tejuelo { font-size: 1.05rem; }
+.aviso-tejuelo strong { font-size: 1.25rem; }
+.shiny-notification { opacity: 1; font-size: 1rem; }
+.photo-slot { margin-bottom: 14px; padding: 10px; border: 1px dashed var(--borde); border-radius: 10px; }
+.photo-ok { color: #2e7d5b; margin: 6px 0; }
+.tabla-scroll { overflow-x: auto; }
+.libros-table th { text-align: left; padding: 6px 8px; border-bottom: 2px solid var(--borde); }
+.form-nav { display:flex; justify-content:space-between; align-items:center; margin-top:22px; gap:10px; }
+
+/* ---- V4 (9/12): listas largas en dos columnas y menos espacio vertical ---- */
+.matriz-fila .form-group, .matriz-fila .shiny-input-container { margin-bottom: 0; }
+.matriz-fila .pretty { margin: 0 0 2px 0; }
+.matriz-cols { column-count: 1; }
+@media (min-width: 900px) { .matriz-cols { column-count: 2; column-gap: 28px; } .matriz-cols .matriz-fila { break-inside: avoid; } }
+.olvido { text-align: center; margin: 10px 0 4px; }
+.recupero-box { background: #f4f8fb; border-radius: 10px; padding: 12px; margin-top: 10px; }
+.item-ok { color: #2e7d5b; font-size: .95em; min-height: 1.1em; margin: 4px 0; }

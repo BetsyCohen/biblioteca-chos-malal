@@ -1,0 +1,477 @@
+list_id,value,label,orden,exclusiva
+si_no,si,Sí,1,FALSE
+si_no,no,No,2,FALSE
+si_no_nose,si,Sí,1,FALSE
+si_no_nose,no,No,2,FALSE
+si_no_nose,no_se,No sé,3,FALSE
+sexo_dni,mujer,Mujer,1,FALSE
+sexo_dni,varon,Varón,2,FALSE
+sexo_dni,x,X,3,FALSE
+identidad_genero,mujer,Mujer,1,FALSE
+identidad_genero,mujer_trans,Mujer trans / travesti,2,FALSE
+identidad_genero,varon,Varón,3,FALSE
+identidad_genero,varon_trans,Varón trans / masculinidad trans,4,FALSE
+identidad_genero,no_binario,No binario,5,FALSE
+identidad_genero,otra,Otra identidad / ninguna de las anteriores,6,FALSE
+identidad_genero,prefiero_no,Prefiero no contestar,7,FALSE
+ocupacion,estudiante,Estudiante,1,FALSE
+ocupacion,docente,Docente,2,FALSE
+ocupacion,bibliotecario,Bibliotecaria/o,3,FALSE
+ocupacion,municipal_no_docente,Personal municipal no docente,4,FALSE
+ocupacion,provincial_no_docente,Personal provincial no docente,5,FALSE
+ocupacion,jubilado,Jubilada/o,6,FALSE
+ocupacion,investigador,Investigador/a,7,FALSE
+ocupacion,otro,Otro ¿Cuál?,8,FALSE
+nivel_educativo,maternal,"Jardín maternal, guardería, centro de cuidado, salas de 0 a 3",1,FALSE
+nivel_educativo,sala_4_5,Sala de 4 o 5 (jardín de infantes o preescolar),2,FALSE
+nivel_educativo,primario,Primario,3,FALSE
+nivel_educativo,secundario_terciario,Secundario o terciario no universitario,4,FALSE
+nivel_educativo,universitario,Universitario de grado,5,FALSE
+nivel_educativo,posgrado,"Posgrado (especialización, maestría o doctorado)",6,FALSE
+nivel_educativo,ninguno,Ninguno de los anteriores,7,FALSE
+motivo_eleccion,tema_genero,Por el tema / género,1,FALSE
+motivo_eleccion,sugerencia_escuela,Por sugerencia de la escuela / universidad,2,FALSE
+motivo_eleccion,estaba_casa,Estaba en mi casa,3,FALSE
+motivo_eleccion,prestado,Me lo prestaron,4,FALSE
+motivo_eleccion,recomendacion_cercano,Me lo recomendó un amigo / familiar / conocido,5,FALSE
+motivo_eleccion,regalo,Me lo regalaron,6,FALSE
+motivo_eleccion,autor,Por el / la autor/a,7,FALSE
+motivo_eleccion,conocia,Lo conocía previamente,8,FALSE
+motivo_eleccion,referente,Porque me lo recomendó un referente político o religioso,9,FALSE
+motivo_eleccion,estudio,Por estudio / capacitación,10,FALSE
+motivo_no_lectura,salud,Problemas de salud,1,FALSE
+motivo_no_lectura,no_estudia,Ya no estudio,2,FALSE
+motivo_no_lectura,sin_libros_casa,No hay libros en mi casa,3,FALSE
+motivo_no_lectura,economicos,Motivos económicos,4,FALSE
+motivo_no_lectura,sin_tiempo,No tengo tiempo,5,FALSE
+motivo_no_lectura,aburre,Me aburre,6,FALSE
+motivo_no_lectura,no_gusta,No me gusta,7,FALSE
+motivo_no_lectura,otro,Otro ¿Cuál?,8,FALSE
+condiciones_salud,alergia,"Alergia al polvo, humedad o pelo de animales",1,FALSE
+condiciones_salud,respiratoria,Asma u otras enfermedades respiratorias,2,FALSE
+condiciones_salud,vision_parcial,Visión parcial,3,FALSE
+condiciones_salud,celiaquia,Celiaquía,4,FALSE
+condiciones_salud,ninguna,Ninguna de las anteriores,5,TRUE
+paises,AF,Afganistán,1,FALSE
+paises,AL,Albania,2,FALSE
+paises,DE,Alemania,3,FALSE
+paises,AD,Andorra,4,FALSE
+paises,AO,Angola,5,FALSE
+paises,AI,Anguila,6,FALSE
+paises,AQ,Antártida,7,FALSE
+paises,AG,Antigua y Barbuda,8,FALSE
+paises,SA,Arabia Saudí,9,FALSE
+paises,DZ,Argelia,10,FALSE
+paises,AR,Argentina,11,FALSE
+paises,AM,Armenia,12,FALSE
+paises,AW,Aruba,13,FALSE
+paises,AU,Australia,14,FALSE
+paises,AT,Austria,15,FALSE
+paises,AZ,Azerbaiyán,16,FALSE
+paises,BS,Bahamas,17,FALSE
+paises,BD,Bangladés,18,FALSE
+paises,BB,Barbados,19,FALSE
+paises,BH,Baréin,20,FALSE
+paises,BE,Bélgica,21,FALSE
+paises,BZ,Belice,22,FALSE
+paises,BJ,Benín,23,FALSE
+paises,BM,Bermudas,24,FALSE
+paises,BY,Bielorrusia,25,FALSE
+paises,BO,Bolivia,26,FALSE
+paises,BA,Bosnia y Herzegovina,27,FALSE
+paises,BW,Botsuana,28,FALSE
+paises,BR,Brasil,29,FALSE
+paises,BN,Brunéi,30,FALSE
+paises,BG,Bulgaria,31,FALSE
+paises,BF,Burkina Faso,32,FALSE
+paises,BI,Burundi,33,FALSE
+paises,BT,Bután,34,FALSE
+paises,CV,Cabo Verde,35,FALSE
+paises,KH,Camboya,36,FALSE
+paises,CM,Camerún,37,FALSE
+paises,CA,Canadá,38,FALSE
+paises,BQ,Caribe neerlandés,39,FALSE
+paises,QA,Catar,40,FALSE
+paises,TD,Chad,41,FALSE
+paises,CZ,Chequia,42,FALSE
+paises,CL,Chile,43,FALSE
+paises,CN,China,44,FALSE
+paises,CY,Chipre,45,FALSE
+paises,VA,Ciudad del Vaticano,46,FALSE
+paises,CO,Colombia,47,FALSE
+paises,KM,Comoras,48,FALSE
+paises,CG,Congo,49,FALSE
+paises,KP,Corea del Norte,50,FALSE
+paises,KR,Corea del Sur,51,FALSE
+paises,CR,Costa Rica,52,FALSE
+paises,HR,Croacia,53,FALSE
+paises,CU,Cuba,54,FALSE
+paises,CW,Curazao,55,FALSE
+paises,CI,Côte d’Ivoire,56,FALSE
+paises,DK,Dinamarca,57,FALSE
+paises,DM,Dominica,58,FALSE
+paises,EC,Ecuador,59,FALSE
+paises,EG,Egipto,60,FALSE
+paises,SV,El Salvador,61,FALSE
+paises,AE,Emiratos Árabes Unidos,62,FALSE
+paises,ER,Eritrea,63,FALSE
+paises,SK,Eslovaquia,64,FALSE
+paises,SI,Eslovenia,65,FALSE
+paises,ES,España,66,FALSE
+paises,US,Estados Unidos,67,FALSE
+paises,EE,Estonia,68,FALSE
+paises,SZ,Esuatini,69,FALSE
+paises,ET,Etiopía,70,FALSE
+paises,PH,Filipinas,71,FALSE
+paises,FI,Finlandia,72,FALSE
+paises,FJ,Fiyi,73,FALSE
+paises,FR,Francia,74,FALSE
+paises,GA,Gabón,75,FALSE
+paises,GM,Gambia,76,FALSE
+paises,GE,Georgia,77,FALSE
+paises,GH,Ghana,78,FALSE
+paises,GI,Gibraltar,79,FALSE
+paises,GD,Granada,80,FALSE
+paises,GR,Grecia,81,FALSE
+paises,GL,Groenlandia,82,FALSE
+paises,GP,Guadalupe,83,FALSE
+paises,GU,Guam,84,FALSE
+paises,GT,Guatemala,85,FALSE
+paises,GF,Guayana Francesa,86,FALSE
+paises,GG,Guernesey,87,FALSE
+paises,GN,Guinea,88,FALSE
+paises,GQ,Guinea Ecuatorial,89,FALSE
+paises,GW,Guinea-Bisáu,90,FALSE
+paises,GY,Guyana,91,FALSE
+paises,HT,Haití,92,FALSE
+paises,HN,Honduras,93,FALSE
+paises,HU,Hungría,94,FALSE
+paises,IN,India,95,FALSE
+paises,ID,Indonesia,96,FALSE
+paises,IQ,Irak,97,FALSE
+paises,IR,Irán,98,FALSE
+paises,IE,Irlanda,99,FALSE
+paises,BV,Isla Bouvet,100,FALSE
+paises,IM,Isla de Man,101,FALSE
+paises,CX,Isla de Navidad,102,FALSE
+paises,NF,Isla Norfolk,103,FALSE
+paises,IS,Islandia,104,FALSE
+paises,AX,Islas Aland,105,FALSE
+paises,KY,Islas Caimán,106,FALSE
+paises,CC,Islas Cocos,107,FALSE
+paises,CK,Islas Cook,108,FALSE
+paises,FO,Islas Feroe,109,FALSE
+paises,GS,Islas Georgia del Sur y Sandwich del Sur,110,FALSE
+paises,HM,Islas Heard y McDonald,111,FALSE
+paises,FK,Islas Malvinas,112,FALSE
+paises,MP,Islas Marianas del Norte,113,FALSE
+paises,MH,Islas Marshall,114,FALSE
+paises,UM,Islas menores alejadas de EE. UU.,115,FALSE
+paises,PN,Islas Pitcairn,116,FALSE
+paises,SB,Islas Salomón,117,FALSE
+paises,TC,Islas Turcas y Caicos,118,FALSE
+paises,VG,Islas Vírgenes Británicas,119,FALSE
+paises,VI,Islas Vírgenes de EE. UU.,120,FALSE
+paises,IL,Israel,121,FALSE
+paises,IT,Italia,122,FALSE
+paises,JM,Jamaica,123,FALSE
+paises,JP,Japón,124,FALSE
+paises,JE,Jersey,125,FALSE
+paises,JO,Jordania,126,FALSE
+paises,KZ,Kazajistán,127,FALSE
+paises,KE,Kenia,128,FALSE
+paises,KG,Kirguistán,129,FALSE
+paises,KI,Kiribati,130,FALSE
+paises,KW,Kuwait,131,FALSE
+paises,LA,Laos,132,FALSE
+paises,LS,Lesoto,133,FALSE
+paises,LV,Letonia,134,FALSE
+paises,LB,Líbano,135,FALSE
+paises,LR,Liberia,136,FALSE
+paises,LY,Libia,137,FALSE
+paises,LI,Liechtenstein,138,FALSE
+paises,LT,Lituania,139,FALSE
+paises,LU,Luxemburgo,140,FALSE
+paises,MK,Macedonia del Norte,141,FALSE
+paises,MG,Madagascar,142,FALSE
+paises,MY,Malasia,143,FALSE
+paises,MW,Malaui,144,FALSE
+paises,MV,Maldivas,145,FALSE
+paises,ML,Mali,146,FALSE
+paises,MT,Malta,147,FALSE
+paises,MA,Marruecos,148,FALSE
+paises,MQ,Martinica,149,FALSE
+paises,MU,Mauricio,150,FALSE
+paises,MR,Mauritania,151,FALSE
+paises,YT,Mayotte,152,FALSE
+paises,MX,México,153,FALSE
+paises,FM,Micronesia,154,FALSE
+paises,MD,Moldavia,155,FALSE
+paises,MC,Mónaco,156,FALSE
+paises,MN,Mongolia,157,FALSE
+paises,ME,Montenegro,158,FALSE
+paises,MS,Montserrat,159,FALSE
+paises,MZ,Mozambique,160,FALSE
+paises,MM,Myanmar (Birmania),161,FALSE
+paises,NA,Namibia,162,FALSE
+paises,NR,Nauru,163,FALSE
+paises,NP,Nepal,164,FALSE
+paises,NI,Nicaragua,165,FALSE
+paises,NE,Níger,166,FALSE
+paises,NG,Nigeria,167,FALSE
+paises,NU,Niue,168,FALSE
+paises,NO,Noruega,169,FALSE
+paises,NC,Nueva Caledonia,170,FALSE
+paises,NZ,Nueva Zelanda,171,FALSE
+paises,OM,Omán,172,FALSE
+paises,NL,Países Bajos,173,FALSE
+paises,PK,Pakistán,174,FALSE
+paises,PW,Palaos,175,FALSE
+paises,PA,Panamá,176,FALSE
+paises,PG,Papúa Nueva Guinea,177,FALSE
+paises,PY,Paraguay,178,FALSE
+paises,PE,Perú,179,FALSE
+paises,PF,Polinesia Francesa,180,FALSE
+paises,PL,Polonia,181,FALSE
+paises,PT,Portugal,182,FALSE
+paises,PR,Puerto Rico,183,FALSE
+paises,HK,RAE de Hong Kong (China),184,FALSE
+paises,MO,RAE de Macao (China),185,FALSE
+paises,GB,Reino Unido,186,FALSE
+paises,CF,República Centroafricana,187,FALSE
+paises,CD,República Democrática del Congo,188,FALSE
+paises,DO,República Dominicana,189,FALSE
+paises,RE,Reunión,190,FALSE
+paises,RW,Ruanda,191,FALSE
+paises,RO,Rumanía,192,FALSE
+paises,RU,Rusia,193,FALSE
+paises,EH,Sáhara Occidental,194,FALSE
+paises,WS,Samoa,195,FALSE
+paises,AS,Samoa Americana,196,FALSE
+paises,BL,San Bartolomé,197,FALSE
+paises,KN,San Cristóbal y Nieves,198,FALSE
+paises,SM,San Marino,199,FALSE
+paises,MF,San Martín,200,FALSE
+paises,PM,San Pedro y Miquelón,201,FALSE
+paises,VC,San Vicente y las Granadinas,202,FALSE
+paises,SH,Santa Elena,203,FALSE
+paises,LC,Santa Lucía,204,FALSE
+paises,ST,Santo Tomé y Príncipe,205,FALSE
+paises,SN,Senegal,206,FALSE
+paises,RS,Serbia,207,FALSE
+paises,SC,Seychelles,208,FALSE
+paises,SL,Sierra Leona,209,FALSE
+paises,SG,Singapur,210,FALSE
+paises,SX,Sint Maarten,211,FALSE
+paises,SY,Siria,212,FALSE
+paises,SO,Somalia,213,FALSE
+paises,LK,Sri Lanka,214,FALSE
+paises,ZA,Sudáfrica,215,FALSE
+paises,SD,Sudán,216,FALSE
+paises,SS,Sudán del Sur,217,FALSE
+paises,SE,Suecia,218,FALSE
+paises,CH,Suiza,219,FALSE
+paises,SR,Surinam,220,FALSE
+paises,SJ,Svalbard y Jan Mayen,221,FALSE
+paises,TH,Tailandia,222,FALSE
+paises,TW,Taiwán,223,FALSE
+paises,TZ,Tanzania,224,FALSE
+paises,TJ,Tayikistán,225,FALSE
+paises,IO,Territorio Británico del Océano Índico,226,FALSE
+paises,TF,Territorios Australes Franceses,227,FALSE
+paises,PS,Territorios Palestinos,228,FALSE
+paises,TL,Timor-Leste,229,FALSE
+paises,TG,Togo,230,FALSE
+paises,TK,Tokelau,231,FALSE
+paises,TO,Tonga,232,FALSE
+paises,TT,Trinidad y Tobago,233,FALSE
+paises,TN,Túnez,234,FALSE
+paises,TM,Turkmenistán,235,FALSE
+paises,TR,Turquía,236,FALSE
+paises,TV,Tuvalu,237,FALSE
+paises,UA,Ucrania,238,FALSE
+paises,UG,Uganda,239,FALSE
+paises,UY,Uruguay,240,FALSE
+paises,UZ,Uzbekistán,241,FALSE
+paises,VU,Vanuatu,242,FALSE
+paises,VE,Venezuela,243,FALSE
+paises,VN,Vietnam,244,FALSE
+paises,WF,Wallis y Futuna,245,FALSE
+paises,YE,Yemen,246,FALSE
+paises,DJ,Yibuti,247,FALSE
+paises,ZM,Zambia,248,FALSE
+paises,ZW,Zimbabue,249,FALSE
+provincias_ar,Buenos Aires,Buenos Aires,1,FALSE
+provincias_ar,Ciudad Autónoma de Buenos Aires,Ciudad Autónoma de Buenos Aires,2,FALSE
+provincias_ar,Catamarca,Catamarca,3,FALSE
+provincias_ar,Chaco,Chaco,4,FALSE
+provincias_ar,Chubut,Chubut,5,FALSE
+provincias_ar,Córdoba,Córdoba,6,FALSE
+provincias_ar,Corrientes,Corrientes,7,FALSE
+provincias_ar,Entre Ríos,Entre Ríos,8,FALSE
+provincias_ar,Formosa,Formosa,9,FALSE
+provincias_ar,Jujuy,Jujuy,10,FALSE
+provincias_ar,La Pampa,La Pampa,11,FALSE
+provincias_ar,La Rioja,La Rioja,12,FALSE
+provincias_ar,Mendoza,Mendoza,13,FALSE
+provincias_ar,Misiones,Misiones,14,FALSE
+provincias_ar,Neuquén,Neuquén,15,FALSE
+provincias_ar,Río Negro,Río Negro,16,FALSE
+provincias_ar,Salta,Salta,17,FALSE
+provincias_ar,San Juan,San Juan,18,FALSE
+provincias_ar,San Luis,San Luis,19,FALSE
+provincias_ar,Santa Cruz,Santa Cruz,20,FALSE
+provincias_ar,Santa Fe,Santa Fe,21,FALSE
+provincias_ar,Santiago del Estero,Santiago del Estero,22,FALSE
+provincias_ar,"Tierra del Fuego, Antártida e Islas del Atlántico Sur","Tierra del Fuego, Antártida e Islas del Atlántico Sur",23,FALSE
+provincias_ar,Tucumán,Tucumán,24,FALSE
+caja_color,verde,Verde,1,FALSE
+caja_color,naranja,Naranja,2,FALSE
+caja_color,amarillo,Amarillo,3,FALSE
+caja_color,azul,Azul,4,FALSE
+caja_color,negra,Negra,5,FALSE
+dewey,000,Generalidades,1,FALSE
+dewey,100,"Filosofía, parapsicología y ocultismo, psicología",2,FALSE
+dewey,200,Religión,3,FALSE
+dewey,300,Ciencias sociales,4,FALSE
+dewey,400,Lenguas,5,FALSE
+dewey,500,Ciencias naturales y matemáticas,6,FALSE
+dewey,600,Tecnología (Ciencias aplicadas),7,FALSE
+dewey,700,"Artes, Bellas artes y artes decorativas",8,FALSE
+dewey,800,Literatura y retórica,9,FALSE
+dewey,900,"Geografía, historia y disciplinas auxiliares",10,FALSE
+caracteristicas_especiales,inscripciones,Inscripciones manuscritas,1,FALSE
+caracteristicas_especiales,dedicatorias,Dedicatorias,2,FALSE
+caracteristicas_especiales,sellos_exlibris,Sellos especiales o ex libris,3,FALSE
+caracteristicas_especiales,documentos_dentro,Documentos dentro,4,FALSE
+caracteristicas_especiales,coleccion_historica,Parece formar parte de una colección histórica,5,FALSE
+caracteristicas_especiales,historia_local,Parece tener relación con la historia o identidad local,6,FALSE
+caracteristicas_especiales,artesanal,Es un libro artesanal,7,FALSE
+caracteristicas_especiales,ninguna,No presenta ninguna de estas características,8,TRUE
+patologias,moho,Tiene moho,1,FALSE
+patologias,insectos_vivos,Tiene insectos vivos,2,FALSE
+patologias,otros_organismos,Tiene otros organismos,3,FALSE
+patologias,ninguna,Ninguna de las anteriores,4,TRUE
+estado_danios,sin_danios,Sin daños relevantes,1,FALSE
+estado_danios,danios_visibles,Con daños visibles,2,FALSE
+estado_danios,danios_importantes,Con daños importantes,3,FALSE
+exterior_observaciones,suciedad,Suciedad,1,FALSE
+exterior_observaciones,manchas,Manchas,2,FALSE
+exterior_observaciones,cinta,Cinta,3,FALSE
+exterior_observaciones,etiquetas,Etiquetas,4,FALSE
+exterior_observaciones,tapas_daniadas,Tapas dañadas,5,FALSE
+exterior_observaciones,lomo_daniado,Lomo dañado,6,FALSE
+exterior_observaciones,partes_desprendidas,Partes desprendidas,7,FALSE
+exterior_observaciones,tapa_faltantes,Tapa con faltantes,8,FALSE
+exterior_observaciones,sin_tapa,Libro sin tapa,9,FALSE
+interior_observaciones,hojas_sueltas,Hojas sueltas,1,FALSE
+interior_observaciones,roturas,Roturas,2,FALSE
+interior_observaciones,faltantes,Faltantes,3,FALSE
+interior_observaciones,manchas,Manchas,4,FALSE
+interior_observaciones,papel_fragil,Papel frágil,5,FALSE
+interior_observaciones,dobladuras,Dobladuras,6,FALSE
+interior_observaciones,anotaciones,Anotaciones / Subrayados,7,FALSE
+tapas_material,papel_cartulina,Papel cartulina,1,FALSE
+tapas_material,tela,Tela,2,FALSE
+tapas_material,cuero,Cuero,3,FALSE
+tapas_material,sintetico,Material sintético,4,FALSE
+tapas_material,otro,Otro ¿Cuál?,5,FALSE
+tapas_material,no_se,No sé,6,FALSE
+tapas_material,sin_tapa,Sin tapa,7,FALSE
+tapas_estado,completas,Completas,1,FALSE
+tapas_estado,desgaste,Con desgaste,2,FALSE
+tapas_estado,deformadas,Deformadas,3,FALSE
+tapas_estado,rotas,Rotas,4,FALSE
+tapas_estado,con_faltantes,Con faltantes,5,FALSE
+tapas_estado,parc_desprendidas,Parcialmente desprendidas,6,FALSE
+tapas_estado,tot_desprendidas,Totalmente desprendidas,7,FALSE
+tapas_estado,sin_tapa,Sin tapa,8,TRUE
+lomo_estado,completo,Completo,1,FALSE
+lomo_estado,desgaste,Con desgaste,2,FALSE
+lomo_estado,deformado,Deformado,3,FALSE
+lomo_estado,roto,Roto,4,FALSE
+lomo_estado,parc_desprendido,Parcialmente desprendido,5,FALSE
+lomo_estado,tot_desprendido,Totalmente desprendido,6,FALSE
+lomo_estado,sin_lomo,Sin lomo,7,TRUE
+exterior_otros,suciedad,Suciedad,1,FALSE
+exterior_otros,manchas,Manchas,2,FALSE
+exterior_otros,etiquetas,Etiquetas,3,FALSE
+exterior_otros,ninguna,Ninguna de las anteriores,4,TRUE
+estructura_unida,si,Sí,1,FALSE
+estructura_unida,parcialmente,Parcialmente,2,FALSE
+estructura_unida,no,No,3,FALSE
+union_tipo,cosidas,Cosidas,1,FALSE
+union_tipo,pegadas,Pegadas,2,FALSE
+union_tipo,ganchos,Ganchos,3,FALSE
+union_tipo,no_se,No sé,4,FALSE
+union_problemas,no,No,1,TRUE
+union_problemas,sueltos,Páginas / cuadernillos sueltos,2,FALSE
+union_problemas,desprendidas,Páginas desprendidas,3,FALSE
+union_problemas,costura_rota,Costura visible o rota,4,FALSE
+union_problemas,ganchos_oxidados,Ganchos oxidados / deformados,5,FALSE
+union_problemas,pegamento_deteriorado,Pegamento deteriorado visible,6,FALSE
+union_problemas,no_se,No sé,7,TRUE
+manipulacion,si,Sí,1,FALSE
+manipulacion,con_dificultad,Con dificultad,2,FALSE
+manipulacion,no,No,3,FALSE
+guardas_estado,no_tiene,No tiene / no se puede determinar si las tuvo,1,FALSE
+guardas_estado,estables,Están presentes y estables,2,FALSE
+guardas_estado,deterioradas,Están presentes pero deterioradas,3,FALSE
+guardas_estado,parc_desprendidas,Están parcialmente desprendidas,4,FALSE
+capitel_estado,no_tiene,No tiene / no se puede determinar si lo tuvo,1,FALSE
+capitel_estado,estable,Está presente y estable,2,FALSE
+capitel_estado,deteriorado,Está presente pero deteriorado,3,FALSE
+capitel_estado,parc_desprendido,Está parcialmente desprendido,4,FALSE
+papel_estado,estable,Estable,1,FALSE
+papel_estado,fragil,Frágil,2,FALSE
+papel_estado,muy_fragil,Muy frágil,3,FALSE
+papel_deterioros,manchas,Manchas,1,FALSE
+papel_deterioros,suciedad,Suciedad,2,FALSE
+papel_deterioros,amarillentas_foxing,Amarillentas / con foxing,3,FALSE
+papel_deterioros,humedad,Humedad / mojaduras,4,FALSE
+papel_deterioros,roturas,Roturas,5,FALSE
+papel_deterioros,dobleces,Dobleces,6,FALSE
+papel_deterioros,faltantes,Faltantes,7,FALSE
+papel_deterioros,perforaciones,Perforaciones,8,FALSE
+papel_deterioros,bordes,Bordes deteriorados,9,FALSE
+papel_deterioros,hojas_sueltas,Hojas sueltas,10,FALSE
+papel_deterioros,quebradizas,Hojas quebradizas,11,FALSE
+papel_deterioros,anotaciones,Anotaciones y/o subrayados,12,FALSE
+papel_deterioros,adhesivos_cintas,Adhesivos / cintas,13,FALSE
+papel_deterioros,ninguna,Ninguna de las anteriores,14,TRUE
+afecta_manipulacion,si,"Sí, dificulta la manipulación",1,FALSE
+afecta_manipulacion,no,No,2,FALSE
+afecta_manipulacion,no_se,No sé,3,FALSE
+intervenciones_previas,cinta,Cinta adhesiva,1,FALSE
+intervenciones_previas,pegamento,Pegamento,2,FALSE
+intervenciones_previas,parches,Parches,3,FALSE
+intervenciones_previas,costuras,Costuras / reparaciones visibles,4,FALSE
+intervenciones_previas,reencuadernacion,Reencuadernación,5,FALSE
+intervenciones_previas,cambio_tapas,Cambio de tapas,6,FALSE
+intervenciones_previas,refuerzos,Refuerzos,7,FALSE
+intervenciones_previas,restauracion,Restauración evidente (sin especificar),8,FALSE
+intervenciones_previas,no_se_observan,No se observan,9,TRUE
+intervenciones_previas,no_se,No sé,10,TRUE
+procedencia,nombre_persona,Nombre de una persona,1,FALSE
+procedencia,apellido_familia,Apellido de una familia,2,FALSE
+procedencia,institucion,Institución,3,FALSE
+procedencia,colectividad,Colectividad,4,FALSE
+procedencia,dedicatoria,Dedicatoria,5,FALSE
+procedencia,sellos_especiales,Sellos especiales (no los típicos de la biblioteca),6,FALSE
+procedencia,exlibris,Ex libris,7,FALSE
+procedencia,anotacion_especial,Una anotación especial,8,FALSE
+procedencia,otro,Otro ¿Cuál?,9,FALSE
+procedencia,ninguna,No observo ninguna,10,TRUE
+caracteristicas_fisicas,ilustraciones,Ilustraciones originales,1,FALSE
+caracteristicas_fisicas,mapas,Mapas,2,FALSE
+caracteristicas_fisicas,fotos,Fotos,3,FALSE
+caracteristicas_fisicas,grabados,Grabados,4,FALSE
+caracteristicas_fisicas,laminas,Láminas,5,FALSE
+caracteristicas_fisicas,manuscritos,Manuscritos,6,FALSE
+caracteristicas_fisicas,documentos_insertos,Documentos insertos,7,FALSE
+caracteristicas_fisicas,encuadernacion_especial,Encuadernación en telas / cueros / especiales,8,FALSE
+caracteristicas_fisicas,ninguna,Ninguna,9,TRUE
+caracteristicas_fisicas,otro,Otro ¿Cuál?,10,FALSE
+tipo_relevamiento,regular,Relevamiento regular,1,FALSE
+tipo_relevamiento,ampliado,Relevamiento ampliado,2,FALSE
+tipo_relevamiento,cuarentena,Cuarentena (libro con patología),3,FALSE
