@@ -1,6 +1,7 @@
 mod_login_ui <- function(id) {
   ns <- NS(id)
   tags$div(class = "card-box narrow",
+    tags$div(class = "portada", logo_marca("con-mastil", "logo-portada")),
     tags$h2("Ingresar"),
     tags$p("Usá el ID y el PIN que te llegaron por mail al completar el alta."),
     shiny::textInput(ns("id"), "ID", width = "100%", placeholder = "Ej. 1001"),

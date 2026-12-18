@@ -1,25 +1,75 @@
-:root { --marca: #1F5F8B; --marca-oscuro: #174a6d; --fondo: #f5f7f9; --borde: #dfe5ea; }
+/* Colores de la app. Paleta del municipio en _brand.yml; acá van los tonos de superficie y los estados
+   para modo claro y oscuro (se cambian con data-bs-theme en <html>, lo maneja input_dark_mode()). */
+:root, [data-bs-theme='light'] {
+  --fondo:#F5F7F9; --superficie:#FFFFFF; --borde:#DFE5EA; --suave:#EAF2F5; --suave-2:#F1F6F8; --sombra:rgba(0,0,0,.05);
+  --texto-suave:#566675;                       /* gris de los logos: 5,9 sobre blanco */
+  --ok:#05795A; --aviso:#9A4A00; --error:#B3261E;
+  --btn-primary:#0E5D7E; --on-primary:#FFFFFF;
+  --btn-success:#05795A; --on-success:#FFFFFF;
+  --btn-danger:#B3261E;  --on-danger:#FFFFFF;
+}
+[data-bs-theme='dark'] {
+  --fondo:#1A1D21; --superficie:#23272C; --borde:#3A4048; --suave:#1F3039; --suave-2:#222A30; --sombra:rgba(0,0,0,.4);
+  --texto-suave:#A9B4BE;
+  --ok:#3DBE97; --aviso:#F29325; --error:#F2B8B5;
+  --btn-primary:#5BB4D6; --on-primary:#10181C;
+  --btn-success:#3DBE97; --on-success:#10181C;
+  --btn-danger:#F2B8B5;  --on-danger:#3B0B08;
+}
+
 body { background: var(--fondo); }
+
+/* ---- logos: cada uno viene en color (fondo claro) y blanco (fondo oscuro); se muestra el que corresponde ---- */
+.logo-marca { display:inline-flex; align-items:center; }
+.logo-oscuro { display:none; }
+[data-bs-theme='dark'] .logo-claro { display:none; }
+[data-bs-theme='dark'] .logo-oscuro { display:inline-block; }
+.logo-topbar img { height:30px; width:auto; }
+.portada { text-align:center; margin-bottom:6px; }
+.logo-portada img { width:100%; max-width:300px; height:auto; }
+
+/* ---- barra superior ---- */
 .topbar { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;
-          background:#fff; border-bottom:3px solid var(--marca); padding:8px 16px; position:sticky; top:0; z-index:50; }
-.brand { display:flex; align-items:center; gap:10px; font-weight:600; color:var(--marca-oscuro); }
-.logo { height:38px; }
-.topbar-right { display:flex; gap:6px; align-items:center; }
+          background:var(--superficie); border-bottom:3px solid var(--bs-primary); padding:8px 16px; position:sticky; top:0; z-index:50; }
+.brand { display:flex; align-items:center; gap:10px; font-weight:600; color:var(--bs-primary); }
+.topbar-right { display:flex; gap:6px; align-items:center; flex-wrap:wrap; }
+.topbar-botones { display:flex; gap:6px; align-items:center; flex-wrap:wrap; }
+
 .container-main { max-width: 860px; margin: 18px auto; padding: 0 12px 60px; }
-.card-box { background:#fff; border:1px solid var(--borde); border-radius:14px; padding:22px 24px; box-shadow:0 1px 3px rgba(0,0,0,.05); }
+.card-box { background:var(--superficie); border:1px solid var(--borde); border-radius:14px; padding:22px 24px; box-shadow:0 1px 3px var(--sombra); }
 .card-box.narrow { max-width: 460px; margin: 30px auto; }
 .center { text-align:center; }
-.muted { color:#6b7782; font-size:.9em; }
-.warn { color:#9a5b00; font-weight:600; }
-.item-error, .err { color:#b3261e; font-size:.9em; min-height:1.1em; margin:4px 0; }
-.has-error { border-left:4px solid #b3261e; padding-left:10px; }
+.muted { color:var(--texto-suave); font-size:.9em; }
+.warn { color:var(--aviso); font-weight:600; }
+.item-error, .err { color:var(--error); font-size:.9em; min-height:1.1em; margin:4px 0; }
+.has-error { border-left:4px solid var(--error); padding-left:10px; }
 .item-row, .form-item { margin-bottom:18px; }
-.id-pin { background:#eef6fb; border-radius:10px; padding:10px; margin:12px auto; max-width:280px; font-size:1.3em; }
+.id-pin { background:var(--suave); border-radius:10px; padding:10px; margin:12px auto; max-width:280px; font-size:1.3em; }
 .tejuelo-box { margin-top:18px; text-align:left; }
 .final-buttons { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:14px; }
-.datos-table { width:100%; } .datos-table td { padding:5px 8px; border-bottom:1px solid var(--borde); } .datos-table td.k { color:#6b7782; width:45%; }
+.datos-table { width:100%; } .datos-table td { padding:5px 8px; border-bottom:1px solid var(--borde); } .datos-table td.k { color:var(--texto-suave); width:45%; }
 .page-nav, .nav-buttons { display:flex; justify-content:space-between; margin-top:22px; gap:10px; }
 @media (max-width:600px) { .card-box { padding:16px 14px; } .brand span { font-size:.85em; } }
+
+/* ---- botones de shinyWidgets (actionBttn): traen colores fijos; los llevamos a la paleta y a los dos modos ---- */
+.bttn-simple.bttn-primary, .bttn-gradient.bttn-primary { background:var(--btn-primary) !important; background-image:none !important; color:var(--on-primary) !important; }
+.bttn-simple.bttn-success, .bttn-gradient.bttn-success { background:var(--btn-success) !important; background-image:none !important; color:var(--on-success) !important; }
+.bttn-simple.bttn-danger,  .bttn-gradient.bttn-danger  { background:var(--btn-danger)  !important; background-image:none !important; color:var(--on-danger)  !important; }
+
+/* ---- casillas y radios (pretty) ---- */
+/* shinyWidgets compila su propio azul fijo; el prefijo [data-bs-theme] sube la especificidad para ganarle */
+[data-bs-theme] .pretty .state label:before { border-color:var(--texto-suave); }
+[data-bs-theme] .pretty input:checked~.state.p-primary label:after, [data-bs-theme] .pretty.p-toggle .state.p-primary label:after { background-color:var(--btn-primary) !important; }
+[data-bs-theme] .pretty input:checked~.state.p-primary label:before { border-color:var(--btn-primary); }
+[data-bs-theme] .pretty input:checked~.state.p-primary .icon, [data-bs-theme] .pretty input:checked~.state.p-primary .svg { color:var(--on-primary); stroke:var(--on-primary); }
+[data-bs-theme] .pretty input:checked~.state.p-primary-o label:before { border-color:var(--btn-primary); }
+[data-bs-theme] .pretty.p-default:not(.p-fill) input:checked~.state.p-primary-o label:after { background-color:var(--btn-primary) !important; }
+[data-bs-theme] .pretty input:checked~.state.p-primary-o .icon, [data-bs-theme] .pretty input:checked~.state.p-primary-o .svg { color:var(--btn-primary); stroke:var(--btn-primary); }
+
+/* ---- listas desplegables (pickerInput) y avisos ---- */
+.bootstrap-select .dropdown-toggle, .bootstrap-select .dropdown-menu, .bootstrap-select .dropdown-menu li a { background-color:var(--superficie); color:var(--bs-body-color); }
+.bootstrap-select .dropdown-menu li.selected a, .bootstrap-select .dropdown-menu li a:hover { background-color:var(--suave); }
+.shiny-notification { background:var(--superficie); color:var(--bs-body-color); border:1px solid var(--borde); opacity:1; font-size:1rem; }
 
 /* ---- ajustes tras la prueba del 23/11 ---- */
 .shiny-input-container, .form-group, .pretty-group { width: 100% !important; max-width: none !important; }
@@ -32,9 +82,8 @@ body { background: var(--fondo); }
 .form-destacado { font-size: 1.15rem; font-weight: 700; margin: 10px 0; }
 .aviso-tejuelo { font-size: 1.05rem; }
 .aviso-tejuelo strong { font-size: 1.25rem; }
-.shiny-notification { opacity: 1; font-size: 1rem; }
 .photo-slot { margin-bottom: 14px; padding: 10px; border: 1px dashed var(--borde); border-radius: 10px; }
-.photo-ok { color: #2e7d5b; margin: 6px 0; }
+.photo-ok { color: var(--ok); margin: 6px 0; }
 .tabla-scroll { overflow-x: auto; }
 .libros-table th { text-align: left; padding: 6px 8px; border-bottom: 2px solid var(--borde); }
 .form-nav { display:flex; justify-content:space-between; align-items:center; margin-top:22px; gap:10px; }
@@ -45,5 +94,5 @@ body { background: var(--fondo); }
 .matriz-cols { column-count: 1; }
 @media (min-width: 900px) { .matriz-cols { column-count: 2; column-gap: 28px; } .matriz-cols .matriz-fila { break-inside: avoid; } }
 .olvido { text-align: center; margin: 10px 0 4px; }
-.recupero-box { background: #f4f8fb; border-radius: 10px; padding: 12px; margin-top: 10px; }
-.item-ok { color: #2e7d5b; font-size: .95em; min-height: 1.1em; margin: 4px 0; }
+.recupero-box { background: var(--suave-2); border-radius: 10px; padding: 12px; margin-top: 10px; }
+.item-ok { color: var(--ok); font-size: .95em; min-height: 1.1em; margin: 4px 0; }

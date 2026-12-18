@@ -20,15 +20,32 @@ OPCIONES   <- read_opciones()
 POOL <- db_pool(CFG)
 onStop(function() pool::poolClose(POOL))
 
-TEMA <- bs_theme(version = 5, primary = "#1F5F8B", success = "#2E7D5B",   # TODO: reemplazar por los colores del municipio
-                 base_font = font_google("Source Sans 3", local = FALSE))
+# Identidad visual del municipio: paleta, Poppins y logos salen de _brand.yml.
+# brand.yml (paquete de R) no soporta colores distintos para claro/oscuro, así que el modo oscuro se ajusta acá:
+# en oscuro el azul/verde se aclaran para mantener contraste (7,2 y 7,3 sobre #1A1D21).
+TEMA <- bs_theme(version = 5, brand = "_brand.yml") |>
+  bs_add_rules("
+    [data-bs-theme='dark'] {
+      --bs-body-bg: #1A1D21;          --bs-body-bg-rgb: 26, 29, 33;
+      --bs-primary: #5BB4D6;          --bs-primary-rgb: 91, 180, 214;
+      --bs-success: #3DBE97;          --bs-success-rgb: 61, 190, 151;
+      --bs-link-color: #5BB4D6;       --bs-link-color-rgb: 91, 180, 214;
+      --bs-link-hover-color: #7CC4DF; --bs-link-hover-color-rgb: 124, 196, 223;
+    }")
 
 ui <- bslib::page_fluid(
   theme = TEMA, title = "Relevamiento Biblioteca Olascoaga",
   shinyjs::useShinyjs(),
   tags$head(tags$link(rel = "stylesheet", href = "style.css"),
+            tags$link(rel = "icon", type = "image/png", href = "favicon.png"),
             tags$meta(name = "viewport", content = "width=device-width, initial-scale=1")),
-  uiOutput("topbar"),
+  # La barra es estática (el interruptor de modo no se puede redibujar sin perder el estado);
+  # solo los botones de sesión se dibujan desde el servidor.
+  tags$header(class = "topbar",
+    tags$div(class = "brand", logo_marca("chml", "logo-topbar"), tags$span("Biblioteca Olascoaga · Relevamiento")),
+    tags$div(class = "topbar-right",
+      uiOutput("topbar_botones", container = function(...) tags$div(class = "topbar-botones", ...)),
+      bslib::input_dark_mode(id = "modo", mode = "light"))),   # siempre arranca en claro
   tags$main(class = "container-main", uiOutput("vista"))
 )
 
@@ -77,15 +94,13 @@ server <- function(input, output, session) {
   observeEvent(input$salir_no, removeModal())
   observeEvent(input$salir_si, cerrar_sesion())
 
-  output$topbar <- renderUI({
-    tags$header(class = "topbar",
-      tags$div(class = "brand", tags$img(src = "logo.png", class = "logo", onerror = "this.style.display='none'"),
-               tags$span("Biblioteca Olascoaga · Relevamiento")),
-      if (!is.null(rv$user)) tags$div(class = "topbar-right",
-        if (rv$view != "home") shinyWidgets::actionBttn("btn_volver", "Inicio", icon = icon("house"), style = "simple", size = "sm", color = "primary"),
-        shinyWidgets::actionBttn("btn_mislibros", "Mis libros", icon = icon("book"), style = "simple", size = "sm", color = "primary"),
-        shinyWidgets::actionBttn("btn_misdatos", "Mis datos", icon = icon("user"), style = "simple", size = "sm", color = "primary"),
-        shinyWidgets::actionBttn("btn_salir", "Cerrar sesión", icon = icon("right-from-bracket"), style = "simple", size = "sm", color = "primary")))
+  output$topbar_botones <- renderUI({
+    req(rv$user)
+    tagList(
+      if (rv$view != "home") shinyWidgets::actionBttn("btn_volver", "Inicio", icon = icon("house"), style = "simple", size = "sm", color = "primary"),
+      shinyWidgets::actionBttn("btn_mislibros", "Mis libros", icon = icon("book"), style = "simple", size = "sm", color = "primary"),
+      shinyWidgets::actionBttn("btn_misdatos", "Mis datos", icon = icon("user"), style = "simple", size = "sm", color = "primary"),
+      shinyWidgets::actionBttn("btn_salir", "Cerrar sesión", icon = icon("right-from-bracket"), style = "simple", size = "sm", color = "primary"))
   })
 
   # Todos los módulos viven siempre en el DOM del árbol de salida; mostramos solo el de la vista actual.

@@ -1,0 +1,70 @@
+# Identidad visual · Municipalidad de Chos Malal (Biblioteca Olascoaga)
+# Colores y logos provistos por el municipio; tipografía: Poppins.
+# Las rutas de los logos son relativas a este archivo. bslib lo lee con bs_theme(brand = "_brand.yml").
+meta:
+  name: Municipalidad de Chos Malal
+
+color:
+  palette:
+    petroleo: "#0E5D7E"       # azul petróleo
+    verde: "#068D64"          # verde de los logos
+    verde-oscuro: "#05795A"   # verde para botones/texto (contraste 5,4 con blanco)
+    verde-claro: "#38A484"
+    naranja: "#F29325"
+    amarillo: "#F3DA63"
+    crema: "#FBF1C0"
+    gris-logo: "#566675"      # gris del texto de los logos
+    tinta: "#212529"
+    rojo: "#B3261E"           # no está en la paleta del municipio; se mantiene el de la app
+    # nombres de Bootstrap (los usan otras herramientas)
+    blue: petroleo
+    green: verde-oscuro
+    teal: verde-claro
+    orange: naranja
+    yellow: amarillo
+    red: rojo
+  foreground: tinta
+  background: "#FFFFFF"
+  primary: petroleo
+  secondary: gris-logo
+  success: verde-oscuro
+  info: verde-claro
+  warning: naranja
+  danger: rojo
+  light: crema
+  dark: tinta
+
+typography:
+  fonts:
+    - family: Poppins
+      source: google
+      weight: [400, 500, 600, 700]
+      style: [normal, italic]
+  base:
+    family: Poppins
+    size: 1rem
+    weight: 400
+  headings:
+    family: Poppins
+    weight: 600
+
+# Colores para fondos claros / blancos para fondos oscuros
+logo:
+  images:
+    chml-color: www/logo-chml-color.png
+    chml-blanco: www/logo-chml-blanco.png
+    siglas-color: www/logo-siglas-color.png
+    siglas-blanco: www/logo-siglas-blanco.png
+    sin-mastil-color: www/logo-sin-mastil-color.png
+    sin-mastil-blanco: www/logo-sin-mastil-blanco.png
+    con-mastil-color: www/logo-con-mastil-color.png
+    con-mastil-blanco: www/logo-con-mastil-blanco.png
+  small:                      # barra superior y favicon (siglas recortadas a "CHML")
+    light: chml-color
+    dark: chml-blanco
+  medium:                     # encabezado (sin uso por ahora)
+    light: sin-mastil-color
+    dark: sin-mastil-blanco
+  large:                      # portada / "acerca de"
+    light: con-mastil-color
+    dark: con-mastil-blanco

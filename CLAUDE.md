@@ -29,6 +29,7 @@ Piloto de una app **R + Shiny** para el proyecto participativo de relevamiento d
 - **Auth**: ID + PIN de 6 dígitos (hash con `sodium`/argon2), bloqueo 15 min tras 5 intentos. **Recuperación de PIN** por mail (nunca en pantalla), 3 pedidos/hora por mail registrados en `recupero_pin`, respuesta genérica que no revela si el mail existe.
 - **Legal/seguridad**: Ley 25.326; solo agregados para publicar; el titular legal de la base es el municipio. Secretos únicamente en `app/.Renviron` (no versionar): `APP_ENV, APP_URL, PGHOST, PGPORT, PGDATABASE, APP_PG_USER, APP_PG_PASSWORD, ANALISTA_PG_PASSWORD, FOTOS_DIR, FOTOS_MAX_PX, MOSTRAR_PIN_EN_PANTALLA, SMTP_USER, SMTP_HOST, SMTP_PORT, SMTP_PASSWORD`. No pegar claves en chats ni código.
 - **Fechas** en `America/Argentina/Buenos_Aires`, formato `dd/mm/aaaa HH:MM`.
+- **Identidad visual** (colores, Poppins y logos autorizados y provistos por el municipio): `app/_brand.yml` → `bs_theme(brand = "_brand.yml")` en `app.R` (requiere el paquete `brand.yml`). Modo claro/oscuro con `bslib::input_dark_mode(id = "modo", mode = "light")` (arranca siempre en claro), ubicado en la barra estática fuera de `renderUI` para no perder el estado. El paquete de R no soporta colores claro/oscuro en brand.yml: los ajustes de oscuro están en `bs_add_rules()` de `app.R` y en las variables `--btn-*`, `--ok`, `--error`, etc. de `style.css`. Nada de colores fijos en el CSS: usar `var(--bs-*)` o esas variables. Logos: `chml` (siglas) en la barra y favicon, `con-mastil` en la portada del login, `sin-mastil` sin uso por ahora (encabezado). Contraste (WCAG AA): el verde `#068D64` no da con texto blanco, por eso `success` es `#05795A`; naranja, amarillo y verde claro solo con texto oscuro; en oscuro el azul pasa a `#5BB4D6` y el verde a `#3DBE97`. shinyWidgets (`actionBttn`, `pretty*`) trae colores fijos: se sobrescriben en `style.css` (los `pretty*` con el prefijo `[data-bs-theme]` para ganar en especificidad).
 
 ## Estructura de carpetas
 ```
@@ -47,6 +48,7 @@ biblioteca-chos-malal/                    # raíz del repo (Git)
     ├── .Renviron.example     # plantilla de secretos; copiar a app/.Renviron (no versionar el real)
     ├── app/
     │   ├── app.R             # global + UI + server; ruteo por rv$view (login, alta, home, menu, libro, misdatos, mislibros)
+    │   ├── _brand.yml        # identidad visual del municipio: paleta, Poppins y logos (lo lee bs_theme(brand = ))
     │   ├── .Renviron         # secretos locales (ignorado por git)
     │   ├── .Rhistory         # historial de R (ignorado por git, no es código)
     │   ├── R/                # lógica y módulos Shiny, uno por archivo
@@ -59,12 +61,13 @@ biblioteca-chos-malal/                    # raíz del repo (Git)
     │   │   ├── photos.R      # store_photo (redimensionado)
     │   │   ├── auth.R        # PIN, login_check, recuperar_pin
     │   │   ├── mail.R        # smtp_enviar, send_alta_mail, send_pin_mail
+    │   │   ├── branding.R    # logo_marca(): dibuja el logo en color y en blanco; el CSS muestra el que toca según el modo
     │   │   ├── widgets.R     # render_item / render_page_items, fotos, orden aleatorio
     │   │   ├── mod_form.R    # módulo genérico de formulario paginado
     │   │   ├── mod_login.R, mod_alta.R, mod_home.R, mod_libro.R
     │   │   └── mod_mis_datos.R, mod_mis_libros.R
     │   ├── spec/             # GENERADO (no editar a mano): alta_spec.csv, libro_spec.csv, paginas.csv, opciones.csv
-    │   ├── www/              # estilos: style.css (logo.png pendiente, identidad visual)
+    │   ├── www/              # style.css, logos del municipio (*-color / *-blanco; "chml" = siglas recortadas, hechas con magick), favicon.png, paleta-colores.jpg
     │   └── fotos/            # fotos subidas, en subcarpetas por mes (p. ej. 2026-12); no versionar
     ├── sql/
     │   ├── 01_schema.sql     # GENERADO: tablas
@@ -94,4 +97,5 @@ Tablas principales: `voluntario`, `libro`, `relevamiento` (+ `relevamiento_regul
 
 ## Estado y pendientes
 - Hecho (v5, 9/12): cerrar sesión con confirmación, recuperación de PIN, "Mis libros" con fecha de inicio, listas largas en dos columnas, sin texto de tejuelo en el formulario, tapas ocultas si "Sin tapa".
-- Pendiente: **identidad visual** (logos y paleta en `Proyecto Chos Malal\Identidad visual`, tipografía **Poppins**; confirmar autorización del municipio) → aplicar en `app/www/style.css`, `TEMA` de `app.R` y `logo.png`; segunda revisión variable por variable de cómo ambos formularios caen en la DB; prueba de cámara en celular (la mini app no conectaba por red local); pasar a datos reales cuando Betsabé avise; despliegue en servidor con HTTPS; diseño de tablero por usuario/KPIs.
+- Hecho (18/12): **identidad visual** aplicada (paleta, Poppins, logos, modo claro/oscuro); el municipio autorizó el uso. Falta revisarla con la app completa y la base arriba (formularios largos, alta, fotos, selector de fechas en oscuro).
+- Pendiente: segunda revisión variable por variable de cómo ambos formularios caen en la DB; prueba de cámara en celular (la mini app no conectaba por red local); pasar a datos reales cuando Betsabé avise; despliegue en servidor con HTTPS; diseño de tablero por usuario/KPIs.
