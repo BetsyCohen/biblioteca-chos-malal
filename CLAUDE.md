@@ -94,8 +94,13 @@ Tablas principales: `voluntario`, `libro`, `relevamiento` (+ `relevamiento_regul
 - `htmltools::tagQuery()$find("input[type=file]")` no funciona; usar `find("input")$filter(...)`.
 - `RPostgres` devuelve `integer64` en conteos (convertir con `as.integer`).
 - `fileInput` con `capture = "environment"` abre la cámara solo en celulares/tablets.
+- pretty-checkbox (shinyWidgets) no corta renglones (`white-space: nowrap`) y posiciona la casilla con porcentajes: un texto largo se pisaba con la columna 2. `style.css` lo corrige para `.pretty.p-curve` (casillas) con sangría y la casilla arriba; los radios (`p-round`) siguen en línea.
+- En los grupos (`matriz-fila`), solo las filas 2..n traen el contenedor `.item-error`; vacío, se oculta con CSS para que el espacio entre filas sea parejo.
+- Los avisos (`showNotification`) tienen un color por tipo en `style.css` (`warning` = naranja de la marca); el prefijo `[data-bs-theme]` es necesario para ganarle a Shiny/bslib.
+- `R` solo lee `.Renviron` al arrancar y desde la carpeta de trabajo; `app.R` lo lee con `readRenviron(".Renviron")` por si se abrió RStudio desde la raíz del repo.
 
 ## Estado y pendientes
 - Hecho (v5, 9/12): cerrar sesión con confirmación, recuperación de PIN, "Mis libros" con fecha de inicio, listas largas en dos columnas, sin texto de tejuelo en el formulario, tapas ocultas si "Sin tapa".
 - Hecho (18/12): **identidad visual** aplicada (paleta, Poppins, logos, modo claro/oscuro); el municipio autorizó el uso. Falta revisarla con la app completa y la base arriba (formularios largos, alta, fotos, selector de fechas en oscuro).
+- Hecho (18/12, correcciones V6): espaciado parejo en "Hábitos de lectura", textos largos de las actividades en dos renglones, aviso del tejuelo en naranja `warning`. Verificado solo en una vista previa sin base de datos.
 - Pendiente: segunda revisión variable por variable de cómo ambos formularios caen en la DB; prueba de cámara en celular (la mini app no conectaba por red local); pasar a datos reales cuando Betsabé avise; despliegue en servidor con HTTPS; diseño de tablero por usuario/KPIs.

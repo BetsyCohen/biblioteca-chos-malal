@@ -3,7 +3,7 @@
 :root, [data-bs-theme='light'] {
   --fondo:#F5F7F9; --superficie:#FFFFFF; --borde:#DFE5EA; --suave:#EAF2F5; --suave-2:#F1F6F8; --sombra:rgba(0,0,0,.05);
   --texto-suave:#566675;                       /* gris de los logos: 5,9 sobre blanco */
-  --ok:#05795A; --aviso:#9A4A00; --error:#B3261E;
+  --ok:#05795A; --aviso:#9A4A00; --error:#B3261E; --aviso-error-bg:#FDECEA;
   --btn-primary:#0E5D7E; --on-primary:#FFFFFF;
   --btn-success:#05795A; --on-success:#FFFFFF;
   --btn-danger:#B3261E;  --on-danger:#FFFFFF;
@@ -11,7 +11,7 @@
 [data-bs-theme='dark'] {
   --fondo:#1A1D21; --superficie:#23272C; --borde:#3A4048; --suave:#1F3039; --suave-2:#222A30; --sombra:rgba(0,0,0,.4);
   --texto-suave:#A9B4BE;
-  --ok:#3DBE97; --aviso:#F29325; --error:#F2B8B5;
+  --ok:#3DBE97; --aviso:#F29325; --error:#F2B8B5; --aviso-error-bg:#4A1F1C;
   --btn-primary:#5BB4D6; --on-primary:#10181C;
   --btn-success:#3DBE97; --on-success:#10181C;
   --btn-danger:#F2B8B5;  --on-danger:#3B0B08;
@@ -69,7 +69,13 @@ body { background: var(--fondo); }
 /* ---- listas desplegables (pickerInput) y avisos ---- */
 .bootstrap-select .dropdown-toggle, .bootstrap-select .dropdown-menu, .bootstrap-select .dropdown-menu li a { background-color:var(--superficie); color:var(--bs-body-color); }
 .bootstrap-select .dropdown-menu li.selected a, .bootstrap-select .dropdown-menu li a:hover { background-color:var(--suave); }
-.shiny-notification { background:var(--superficie); color:var(--bs-body-color); border:1px solid var(--borde); opacity:1; font-size:1rem; }
+/* avisos: cada tipo con su color (con el prefijo [data-bs-theme] para ganarle a Shiny/bslib) */
+[data-bs-theme] .shiny-notification { background:var(--superficie); color:var(--bs-body-color); border:1px solid var(--borde); opacity:1; font-size:1rem; }
+[data-bs-theme] .shiny-notification-message { background:var(--suave); border-color:var(--bs-primary); }
+[data-bs-theme] .shiny-notification-error   { background:var(--aviso-error-bg); border-color:var(--error); }
+/* warning = naranja de la marca con texto oscuro (contraste 6,6), igual en claro y oscuro */
+[data-bs-theme] .shiny-notification-warning { background:#F29325; color:#212529; border-color:#A64F00; }
+[data-bs-theme] .shiny-notification-warning .shiny-notification-close { color:#212529; }
 
 /* ---- ajustes tras la prueba del 23/11 ---- */
 .shiny-input-container, .form-group, .pretty-group { width: 100% !important; max-width: none !important; }
@@ -93,6 +99,16 @@ body { background: var(--fondo); }
 .matriz-fila .pretty { margin: 0 0 2px 0; }
 .matriz-cols { column-count: 1; }
 @media (min-width: 900px) { .matriz-cols { column-count: 2; column-gap: 28px; } .matriz-cols .matriz-fila { break-inside: avoid; } }
+/* ---- V6 (18/12): filas parejas y textos largos en dos renglones ---- */
+/* Las filas 2..n traen un contenedor de error y la 1ª no: el hueco quedaba desparejo. Lo ocultamos si está vacío. */
+.matriz-fila .item-error:empty { display: none; }
+.matriz-fila:has(input[type=radio]) { margin: 0 0 12px; }   /* filas "título + Sí/No": mismo espacio entre todas */
+/* pretty-checkbox no deja cortar el renglón (nowrap) y el texto largo se pisaba con la columna 2.
+   Permitimos el salto con sangría (el 2º renglón queda alineado con el texto) y la casilla arriba, junto al 1er renglón. */
+.pretty.p-curve { white-space: normal; display: block; margin-right: 0; line-height: 1.3; }
+.pretty.p-curve .state label { display: block; text-indent: 0; padding-left: 1.6em; }
+.pretty.p-curve .state label:before, .pretty.p-curve .state label:after,
+.pretty.p-curve .state .icon, .pretty.p-curve .state .svg { top: .1em; }
 .olvido { text-align: center; margin: 10px 0 4px; }
 .recupero-box { background: var(--suave-2); border-radius: 10px; padding: 12px; margin-top: 10px; }
 .item-ok { color: var(--ok); font-size: .95em; min-height: 1.1em; margin: 4px 0; }
