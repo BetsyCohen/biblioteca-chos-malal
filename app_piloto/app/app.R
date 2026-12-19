@@ -1,4 +1,8 @@
 # Biblioteca Olascoaga · piloto de relevamiento. Una sola app: login, alta, carga de libros, "Mis datos".
+# R solo lee .Renviron al arrancar y desde la carpeta de trabajo; si se abrió RStudio desde la raíz del repo,
+# no lo encuentra. Shiny corre la app con app/ como carpeta de trabajo, así que lo leemos acá (en el servidor no existe: usa las variables del contenedor).
+if (file.exists(".Renviron")) readRenviron(".Renviron")
+
 library(shiny)
 library(shinyjs)
 library(bslib)
